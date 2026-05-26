@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio website for Nancy, showcasing profile, skills, projects, and contact information." />
+  <title>Nancy | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">Nancy</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary" href="sign-up.html">Sign Up</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div>
+          <h1 id="hero-title">
+            Front-End Developer &amp; Creative Problem Solver
+          </h1>
+          <p>
+            I am Nancy, a developer focused on building responsive,
+            accessible, and user-friendly web experiences.
+          </p>
+          <p>
+            I enjoy turning ideas into clean, functional interfaces with
+            modern web technologies and strong development practices.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="nicyphoto.jpg" alt="Nancy portrait" loading="lazy" decoding="async" width="680" height="850" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+      <p>
+        I am passionate about web development and committed to writing
+        maintainable, standards-based code. My goal is to create digital
+        experiences that are both visually appealing and easy to use.
+      </p>
+      <p>
+        I value continuous learning, collaboration, and building solutions
+        that solve real problems effectively.
+      </p>
+    </section>
+
+    <div class="skill-project">
+      <section id="skills" class="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <p>
+          Here are some of the technologies and strengths I bring to projects:
+        </p>
+        <ul class="skill-list">
+          <li>HTML5 and semantic markup</li>
+          <li>CSS3 and responsive design</li>
+          <li>JavaScript fundamentals</li>
+          <li>Version control with Git and GitHub</li>
+          <li>Problem-solving and attention to detail</li>
+        </ul>
+      </section>
+
+      <section id="projects" class="project" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+
+        <article>
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A responsive portfolio website designed to present my profile,
+            skills, and project work in a clear and professional way.
+          </p>
+        </article>
+
+        <article>
+          <h3>Landing Page Project</h3>
+          <p>
+            A modern landing page built with a focus on layout structure,
+            readability, and mobile-friendly design.
+          </p>
+        </article>
+      </section>
+    </div>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <form class="contact-form" aria-label="Contact form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="social">
+        <h3>Follow</h3>
+        <ul class="social-list">
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+        </ul>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright">&copy; 2026 Nancy. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+body {
+    background-color: rgb(216, 202, 202);
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: 0;
+}
+
+.sign-up {
+    max-width: 400px;
+    width: 100%;
+    background-color: rgba(9, 84, 170, 0.014);
+    align-content: center;
+    justify-content: center;
+}
+
+button {
+    border-radius: 1rem;
+    padding: 3%;
+    background-color: rgba(4, 167, 31, 0.815);
+    border: none;
+    margin-bottom: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    display: grid;
+    flex-direction: colum;
+    gap: 2rem;
+    max-width: 100%;
+
+}
+
+form input {
+    padding: 1rem;
+    border: 1px solid #ebece6;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    width: 80%;
+}
+
+form label {
+    font-weight: 600;
+    color: #6200ff;
+    margin: bottom 1px;
+    font-size: 18px;
+}
