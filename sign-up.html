@@ -13,10 +13,13 @@
   <div class="sign-up">
 
     <h1>sign-up</h1>
-    <form class="sign-up" id="sign-up">
-      <div class="usename">
-        <label for="usename">usename</label>
-        <input type="text" id="usename" name="usename" placeholder="Enter your usename" required />
+    <p class="back-home">
+      <a href="index.html">Back to home page</a>
+    </p>
+    <form class="sign-up" id="sign-up" action="signup.php" method="POST">
+      <div class="username">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required />
       </div>
 
       <div class="email">
@@ -30,6 +33,8 @@
       </div>
       <button type="submit">sign-up</button>
     </form>
+
+    
   </div>
 
   <script src="sign-up.js"></script>

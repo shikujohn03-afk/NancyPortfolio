@@ -19,7 +19,7 @@ if (heroTitle) {
 const contactForm = document.querySelector('.contact-form');
 
 if (contactForm) {
-  contactForm.addEventListener('submit', (event) => {
+  contactForm.addEventListener('submit', async (event) => {
     event.preventDefault();
 
     const name = contactForm.querySelector('#name');
@@ -36,22 +36,44 @@ if (contactForm) {
     const previousText = submitButton.textContent;
     submitButton.textContent = 'Sending...';
 
-    // Simulate async send
-    window.setTimeout(() => {
-      contactForm.reset();
-      submitButton.disabled = false;
-      submitButton.textContent = previousText || 'Send Message';
+    const formData = new FormData(contactForm);
 
-      const successMessage = document.createElement('p');
-      successMessage.textContent = 'Thanks for contacting me — your message has been sent.';
-      successMessage.style.marginTop = '1rem';
-      successMessage.style.color = '#ffd27a';
-      successMessage.style.fontWeight = '700';
-      contactForm.appendChild(successMessage);
+    try {
+      const response = await fetch('contact.php', {
+        method: 'POST',
+        body: formData
+      });
+
+      const result = await response.json();
+
+      if (result.success) {
+        contactForm.reset();
+      }
+
+      const statusMessage = document.createElement('p');
+      statusMessage.textContent = result.message;
+      statusMessage.style.marginTop = '1rem';
+      statusMessage.style.fontWeight = '700';
+      statusMessage.style.color = result.success ? '#ffd27a' : '#ff6b6b';
+
+      const existingMessage = contactForm.querySelector('.form-status');
+      if (existingMessage) {
+        existingMessage.remove();
+      }
+
+      statusMessage.className = 'form-status';
+      contactForm.appendChild(statusMessage);
 
       window.setTimeout(() => {
-        successMessage.remove();
+        statusMessage.remove();
       }, 5000);
-    }, 800);
+    } catch (error) {
+      alert('Something went wrong while sending your message. Please try again.');
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = previousText || 'Send Message';
+    }
   });
 }
+
+// js for signup page
